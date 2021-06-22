@@ -22,5 +22,5 @@ This configuration file defines
 * the list of applications that scalus can run to handle protocols
 * defines the application that scalus will run for each protocol
 
-An example scalus.json file is supplied with scalus, which runs some common applications on the supported platforms. The structure of the scalus.json file is described here TODO
+An example scalus.json file is supplied with scalus, which shows how to run some common applications on each of the supported platforms. The structure of the scalus.json file is described here [Token Details](https://github.com/OneIdentity/SCALUS/wiki/Scalus-Tokens)
 

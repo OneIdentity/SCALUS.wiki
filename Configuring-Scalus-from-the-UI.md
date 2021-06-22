@@ -5,6 +5,8 @@ From the UI you can:
 * Add a new application to handle a protocol on one or more supported platforms. Any number of applications can be defined to handle a protocol in different ways, on any of the 3 supported platforms (windows, linux, macosx).
 * Select exactly 1 application to handle each protocol on the current platform.
 * Register or unregister each protocol with the underlying OS. 
+* Import an alternate configuration file.    
+* Export the current configuration to a file for use on another platform.    
 
 ## Defining an application:
 * Define the parser that will be used to parse the URL into tokens

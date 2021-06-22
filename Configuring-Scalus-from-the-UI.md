@@ -1,4 +1,5 @@
-The scalus UI allows you to view and edit the current scalus configuration.     
+The scalus UI allows you to view and edit the current [scalus configuration](https://github.com/OneIdentity/SCALUS/wiki/The-Scalus-Configuration-File).   
+
 From the UI you can:
 * Add a new protocol, that can be  parsed by one of the 4 predefined parsers. Any number of protocols can be defined.
 * Add a new application to handle a protocol on one or more supported platforms. Any number of applications can be defined to handle a protocol in different ways, on any of the 3 supported platforms (windows, linux, macosx).

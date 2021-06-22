@@ -1,3 +1,4 @@
+# Scalus   Session Client Application Launch Uri System
 
 scalus allows you to configure custom URL handlers on a host, so that you can choose to launch your preferred application when you click on a URL link in a web browser. 
 

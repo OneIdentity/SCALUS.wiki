@@ -1,5 +1,5 @@
-The following tokens can be identified in the scalus.json file by enclosing with ‘%’, e.g.     
-_“Exec” : “%AppData%/MycustomProgram.exe”,_    
+The following tokens can be reference in the scalus.json file by enclosing with ‘%’, e.g.     
+    `“Exec” : “%AppData%/HandlersFor%Protocol%/MycustomProgram%Host%.exe”`
 
 |Name | Description |
 |-----| ---- |
